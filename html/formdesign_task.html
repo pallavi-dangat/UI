@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .wraper {
+            width: 80%;
+            min-height: 100px;
+            border: 1px solid lightgray;
+            margin: auto;
+            /* background-color: gainsboro; */
+        }
+
+        .wraper h1 {
+            text-align: center;
+            padding: 20px;
+        }
+
+        .nav {
+            width: 100%;
+            height: 100px;
+            display: flex;
+            padding-left: 45px;
+            /* background-color:white; */
+        }
+
+        .box {
+            width: 24.8%;
+            height: 100px;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .box i {
+            border-radius: 50%;
+            padding: 10px;
+            background-color: cornflowerblue;
+        }
+
+        .main_con {
+            width: 100%;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 10px;
+            /* background-color: darkcyan; */
+
+        }
+
+        .main_con .right {
+            width: 45%;
+            height: 450px;
+            margin-left: 30px;
+
+            /* background-color: crimson; */
+        }
+
+        .main_con .left {
+            width: 44%;
+            height: 450px;
+            background-color: darkmagenta;
+        }
+
+        .main_con h4 {
+            /* margin-left: 30px; */
+            margin-top: 50px;
+        }
+
+        .form {
+            display: flex;
+            /* margin-left: 30px; */
+            margin-top: 15px;
+        }
+
+        .form .label1 {
+            margin-right: 20px;
+            margin-top: 20px;
+
+        }
+
+        .label1 input {
+            margin-top: 10px;
+            border: none;
+            border-bottom: 1px solid gray;
+        }
+
+        #n1
+        {
+            width: 348px;
+        }
+        #n2
+        {
+            width: 348px;
+        }
+        .form .label2 {
+            margin-top: 20px;
+        }
+
+        .label2 input {
+            margin-top: 10px;
+            border: none;
+            border-bottom: 1px solid gray;
+        }
+
+        .label3 {
+            margin-top: 25px;
+        }
+
+        .label3 input {
+            margin-top: 10px;
+            border: none;
+            border-bottom: 1px solid gray;
+        }
+
+        .label4 {
+            margin-top: 25px;
+        }
+
+        .label4 input {
+            margin-top: 10px;
+            border: none;
+            border-bottom: 1px solid gray;
+            border: bottom heigth 20px;
+        }
+
+        .right button 
+        {
+            background-color: #00bcd4;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 30px;
+        }
+        .left img
+        {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wraper">
+        <h1>Contact From#3</h1>
+        <div class="nav">
+            <div class="box">
+                <i class="fa-solid fa-location-dot"></i>
+                <h4>Address:198 West 21th Street, <br>Suite 721 New York NY 10016</h4>
+            </div>
+
+            <div class="box">
+                <i class="fa-sharp fa-solid fa-square-phone"></i>
+                <h4>Phone : 7558654589</h4>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-envelope"></i>
+                <h4>Email:navya12@gmail.com</h4>
+            </div>
+
+            <div class="box">
+                <i class="fa-sharp fa-solid fa-earth-americas"></i>
+                <h4>Website:youtubesite.com</h4>
+            </div>
+        </div>
+
+        <div class="main_con">
+            <div class="right">
+                <h4>Contact Us</h4>
+                <div class="form">
+                    <div class="label1">
+                        <label for="">FULL FORM</label> <br>
+                        <input type="text"  placeholder="Name" id="nam">
+                    </div>
+                    <div class="label2">
+                        <label for="">EMAIL ADDRESS</label> <br>
+                        <input type="text" placeholder="Email" id="mail">
+                    </div>
+                </div>
+
+                <div class="label3">
+                    <label for="">SUBJECT</label> <br>
+                    <input type="text" id="n1" placeholder="Subject" id="sub">
+                </div>
+                <div class="label4">
+                    <label for="">MESSAGE</label><br>
+                    <input type="text" id="n2" placeholder="Message" id="mes">
+                </div>
+                <button type="submit">Send Message</button>
+            </div>
+            <div class="left">
+             <img src="../img/lionform.mp3.png" alt="">
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

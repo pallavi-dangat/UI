@@ -1,0 +1,151 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container
+{
+    width: 80%;
+    min-height: 100px;
+    margin: auto;
+    border: solid 2px #000;
+}
+.main_head{
+    width: 100%;
+    min-height: 100%;
+}
+.main_head .heading
+{
+   width: 47%;
+   height: 60px;
+   float: left;
+   background-color: black;
+
+}
+.main_head .heading h1
+{
+    padding: 10px;
+    color:white;
+    font-family: "Poppins",sans-serif;
+}
+.main_head .menu
+{
+    width: 52%;
+    height: 60px; 
+    float: right;
+    padding-top: 18px;
+    background-color: black;
+    
+}
+.menu a
+{ 
+    padding: 10px;
+    text-decoration: none;
+    color:white;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: "Poppins",sans-serif;
+}
+.menu a:hover
+{
+    background-color: salmon;
+    color: blueviolet;
+}
+.slider
+{
+  width: 100%;
+  height: 560px; 
+}
+.slider img
+{
+    width: 100%;
+    height: 508px;
+    margin-top: 10px;
+}
+.main_con{
+    width: 100%;
+    min-height: 650px;
+    margin-top: 10px;
+}
+.main_con .side_body
+{
+    width: 23%;
+    min-height: 300px;
+    float: left;
+    background-color: rgb(140, 136, 143);
+    margin-top: 15px;
+}
+.side_body h4
+{
+    margin-top: 80px;
+}
+.side_body .sidebar
+{
+    width: 100%;
+    height: 342px;
+    /* border: 1px solid black; */
+    background-color: blue;
+}
+.sidebar img
+{
+    width: 100%;
+    height: 100%;
+}
+.main_con .body
+{
+  width: 75%;
+  min-height: 300px;
+  float: right;
+}
+.body .headertext h2
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1.3em;
+    padding-top: 10px;
+}
+.body .text p
+{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 1em;
+    text-align: justify; 
+    padding: 10px;
+}
+.body .adv
+{
+    width: 98%;
+    min-height: 300px;
+}
+.adv img
+{
+    width: 100%;
+    height: 450px;
+}
+.footer
+{
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    display: flex;
+}
+.footer h3
+{
+    width: 30%;
+    height: 50px;
+    color: white;
+    padding-top: 14px;
+    padding-left: 20%;
+}
+.footer .left_foot
+{
+    width: 30%;
+    height: 50px;
+    color: white;
+    margin-left: 25%;
+    text-align: center;
+}
+.left_foot i
+{
+    margin: 15px;
+    font-size: 25px;
+}

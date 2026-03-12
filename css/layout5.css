@@ -1,0 +1,173 @@
+@import url('https://fonts.googleapis.com/css2?family=Sedan:ital@0;1&display=swap');
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.wraper
+{
+    width: 60%;
+    min-height: 100px;
+    margin: auto;
+    /* border: 5px solid black; */
+}
+.main_head
+{
+    width:100%;
+    height: 60px;
+}
+.main_head .logo
+{
+     width: 42%;
+     height: 60px;
+     float: left;
+     background-image: linear-gradient(#0F2027,#203A43,#2C5364);
+}
+.logo h1
+{
+    padding: 14px;
+    color: white;
+    /* margin-left: 85px; */
+    /* font-family: "Sedan", serif; */
+}
+.logo h1:hover
+{
+    background-color: purple;
+    color:  black;
+}
+.main_head .menu
+{
+    width: 55%;
+    height: 60px;
+    float: right;
+    padding-top: 20px;
+    background-image: linear-gradient(#0F2027,#203A43,#2C5364);
+}
+.menu a
+{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+}
+.menu a:hover
+{
+    background-color:black;
+    color: rgb(248, 20, 20);
+}
+.slider
+{
+    width: 100%;
+    height: 100%;
+    /* background-size: 100%,100%; */
+    margin-top: 10px;
+}
+.slider img{
+    width: 100%;
+    height: 100%;
+}
+.clearfix::after
+{
+    content: "";
+    display: block;
+    clear: both;
+}
+.box
+{
+    width: 100%;
+    min-height: 600px;
+}
+.card
+{
+    width: 32%;
+    min-height: 520px;
+    border: 1px solid black;
+    border-radius: 20px;
+    float: left;
+    margin-left: 10px
+}
+.imag
+{
+    width: 100%;
+    height: 350px;
+    background-image: linear-gradient(#c31432,#240b36);
+    border-radius: 20px;
+}
+.imag img 
+{
+    width: 60%;
+    height: 60%;
+    border-radius: 50%;
+    margin-top: 60px;
+    margin-left: 50px;
+    object-fit: cover;
+}
+.card h2
+{
+    padding-top: 10px;
+    text-align: center;
+    font-family: "Sedan", serif;
+}
+.card p
+{
+    padding: 10px;
+    text-align: justify;
+    font-family: "Sedan", serif;
+}
+.know_more
+{
+    width: 100px;
+    height: 30px;
+    margin-left: 80px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-family: "Sedan", serif;
+    text-align: center;
+    margin: auto;
+    padding-top: 4px;
+}
+.know_more:hover
+{
+    background-color: black;
+    color: rgb(248, 20, 20);
+}
+.social
+{
+    width: 100%;
+    height: 50px;
+    background-color: navy;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+.social i
+{
+    color: white;
+    font-size: 1.1em;
+    padding: 15px;
+    margin-left: 2px;
+    margin-top: 3px;
+}
+.social i:hover
+{
+    background-color: black;
+    color: white;
+}
+.footer
+{
+    width: 100%;
+    height: 100px;
+    background-image: linear-gradient(#200122,#6f0000);
+}
+.footer h3
+{
+    text-align: center;
+    line-height: 105px;
+    color: white;
+}
+.footer h3:hover
+{
+    background-color: red;
+    color: rgb(0, 0, 0);
+}

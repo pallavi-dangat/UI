@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto Condensed", sans-serif;
+}
+.wraper
+{
+    width: 80%;
+    min-height: 100px;
+    margin: auto;
+    border: 1px solid lightgray;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 60px 60px 350px 200px 350px 60px ;
+    grid-template-areas: "logo logo logo"
+                         "menu menu menu"
+                         "slidebar slidebar slidebar"
+                         "prod1 prod2 sidebar"
+                         "con con sidebar"
+                         "footer footer footer";
+    grid-gap:5px;
+    
+}
+.logo
+{
+    background-color:blueviolet;
+    color: white;
+    grid-area: logo;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu
+{
+    background-color: brown;
+    color: white;
+    grid-area: menu;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.slidebar
+{
+    background-color: chartreuse;
+    color: white;
+    grid-area: slidebar;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.prod1
+{
+    background-color: cornflowerblue;
+    color: white;
+    grid-area: prod1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.prod2
+{
+    background-color: darkblue;
+    color: white;
+    grid-area: prod2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sidebar
+{
+    background-color: darkmagenta;
+    color: white;
+    grid-area: sidebar;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con
+{
+    background-color: deeppink;
+    color: white;
+    grid-area: con;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footer
+{
+    background-color: gold;
+    color: white;
+    grid-area: footer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

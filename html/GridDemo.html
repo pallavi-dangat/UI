@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+    <style>
+        *
+        {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .container
+        {
+            width: 80%;
+            min-height: 100px;
+            margin: auto;
+            border:1px solid lightgray;
+            display: grid;
+            grid-gap: 5px;
+            grid-template-columns: repeat(3,1fr);
+        }
+        .box1
+        {
+            background-color: orange;
+            color: white;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* grid-row: 1/2; */
+           /* grid-column: 1/5; */
+            grid-column: 1/-1;
+        }
+        .box2
+        {
+            background-color: pink;
+            color: white;
+            height: 400px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* height: 400px; */
+        }
+        .box2 p
+        {
+            text-align: justify;
+            /* text-align: center; */
+            /* padding: 20px; */
+        }
+        .box3
+        {
+            background-color: red;
+            color: white;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            grid-column: 2/4;
+            height: 400px;
+
+        }
+        .box3 img
+        {
+            width: 100%;
+            height: 100%;
+        }
+        .box4
+        {
+          background-color: black;
+          color: white;
+          height: 100px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          /* grid-column: 3/1; */
+          height: 300px;
+        }
+        .box4 img
+        {
+            width: 100%;
+            height: 300px;
+        }
+        .box5
+        {
+            background-color: chartreuse;
+            color: white;
+            height: 100px;
+            /* display: flex; */
+            justify-content: center;
+            align-items: center;
+            /* grid-row: 1/2;
+            grid-column: 3/4;  */
+            height: 300px;
+        }
+        .box5 .slide
+        {
+            text-align: justify;
+            padding: 10px;
+            text-align: center;
+            margin-top: 60px;
+        }
+        .slide h1
+        {
+           margin-bottom: 20px;
+           font-size: 40px;
+        }
+        .box6
+        {
+            background-color: fuchsia;
+            color: white;
+            height: 100px;
+            /* display: flex; */
+            justify-content: center;
+            align-items: center;
+            /* grid-row: 1/2; */
+            height: 300px;
+           
+        }
+        .box6 .imag
+        {
+           text-align: center;
+           margin-top: 80px;
+        }
+        .imag i
+        {
+            grid-gap: 5px;
+            padding: 10px;
+            font-size: 40px;
+            /* margin-top: 100px; */
+        }
+        .imag h1
+        {
+           text-align: center;
+           font-size: 50px;
+           margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box1">
+            <h1>Company Name</h1>
+        </div>
+        <div class="box2">
+            <div class="text">
+                <marquee direction="up" scrollamount="3" onmouseover="this.stop()" onmouseleave="this.start()">
+                    <p>Lorem ipsum dolor sit amet.dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit amet.dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit amet.dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit amet.dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit amet.dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit amet.dolor sit amet.</p>
+    
+
+                <p>Lorem ipsum dolor sit amet.dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit amet.dolor sit amet.</p>
+                <p>Lorem ipsum dolor sit amet.dolor sit amet.</p>
+                </marquee>
+            </div>
+        </div>
+        <div class="box3">
+            <img src="..//img/meeting.jpg" alt="">
+        </div>
+        <div class="box4">
+            <img src="..//img/ali-morshedlou-WMD64tMfc4k-unsplash.jpg" alt="">
+        </div>
+        <div class="box5">
+            <div class="slide">
+                <h1>INFORMATION</h1>
+                <P>Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis ea tempore dolores, animi nemo fuga facere dicta quisquam magnam quae enim nisi sit? Omnis perferendis voluptatibus voluptate est similique consequatur! Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit a expedita officiis, voluptatem dolore accusantium unde! Minima dolor iusto sint.</P>
+            </div>
+            </div>
+        <div class="box6">
+            <div class="imag">
+                <h1>Logo</h1>
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-twitter"></i>
+                <i class="fa-brands fa-square-instagram"></i>
+                <i class="fa-brands fa-whatsapp"></i>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

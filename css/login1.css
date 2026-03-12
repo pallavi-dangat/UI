@@ -1,0 +1,127 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container
+{
+    width: 60%;
+    min-height: 500px;
+    background-color: aqua;
+    margin: auto;
+    margin-top: 80px;
+    padding: 25px;
+}
+.first
+{
+    width: 40%;
+    height: 450px;
+    padding:5px;
+    float: left;
+    background-color: azure;
+}
+/* .first .login
+{
+    width: 50%;
+    height: 450px;
+    float: left;
+} */
+.login h1
+{
+    margin-top: 20px;
+    margin-left: 20px; 
+}
+.login p
+{
+    margin-left: 20px;
+}
+.login a
+{
+    color: blueviolet;
+}
+.lable1
+{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.inp input
+{
+     width: 280px;
+     padding: 10px;
+     border-radius: 5px;
+}
+.lable2
+{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.lable2 a
+ {
+    margin-left: 95px;
+    color: blueviolet;
+ }
+.inp1 input
+{
+    width: 280px;
+     padding: 10px;
+     border-radius: 5px;  
+}
+.rem
+{
+    margin-left: 20px;
+    margin-top: 20px;
+    font-size: small;
+}
+.sub input
+{
+    width: 280px;
+    padding: 8px;
+    margin-left: 20px;
+    margin-top: 20px;
+    background-color: blueviolet;
+    border-radius: 5px;
+    color: white;
+}
+.end h5
+{
+    margin-left: 20px;
+    margin-top: 15px;
+    color: grey;
+}
+.G input
+{
+    width: 130px;
+    margin-top: 20px;
+    float: left;
+    margin-left: 20px;
+    padding: 13px;
+    border-radius: 5px;
+    border: solid 2px red;
+    color: red;
+}
+.F input
+{
+    width: 130px;
+    margin-top: 20px;
+    float: right;
+    margin-right: 20px;
+    padding: 13px;
+    border-radius: 5px;
+    border: solid 2px rgb(0, 4, 255);
+    color: blue;
+}
+.second
+{
+    width: 50%;
+    height: 450px;
+    padding:5px;
+    float: left;
+}
+.imag img
+{
+    width: 455px;
+    height: 448px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}

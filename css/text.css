@@ -1,0 +1,53 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.box
+{
+    width: 400px;
+    min-height: 500px;
+    border: 5px solid lightgrey;
+    margin: auto;
+    /* overflow: scroll; */
+    /* overflow-x:scroll; */
+    /* overflow-y:scroll; */
+}
+.text
+{
+    padding: 10px;
+}
+.text h1
+{
+    padding: 10px;
+    text-align: center;
+    margin-bottom: 20px;
+    /* text-decoration:underline; */
+    /* text-decoration-line: underline; */
+    /* text-decoration-color: green; */
+    /* text-decoration-style: double; */
+    text-transform: uppercase;
+    /* text-shadow: 20px 15px 5px lightslategrey; */
+    /* -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color:black;
+    -webkit-text-fill-color: transparent; */
+}
+.text h1:hover
+{
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color:blue;
+    -webkit-text-fill-color: transparent;
+}
+.text p
+{
+    text-align: justify;
+    text-transform: capitalize;
+    text-indent: 30px;
+    /* letter-spacing: 3px; */
+    /* word-spacing: 20px; */
+    /* text-align-last:right; */
+    /* text-indent:right; */
+    line-height: 25px;
+    /* text-transform:uppercase; */
+}

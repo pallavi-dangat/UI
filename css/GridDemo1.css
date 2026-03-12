@@ -1,0 +1,145 @@
+*
+{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.wraper
+{
+    width: 60%;
+    min-height: 100px;
+    margin: auto;
+    border: 1px solid lightgrey;
+    display: grid;
+    grid-gap:5px;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows:repeat(2,100px) repeat(1,auto) repeat(1,300px) repeat(1,100px);
+}
+.logo
+{
+    background-color:rgb(112, 92, 52);
+    grid-column: 1/4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 2.2em;
+}
+.logo h1:hover
+{
+    background-color: white;
+    color: black;
+}
+.menu
+{
+    background-color:rgb(157, 136, 98);
+    grid-column: 1/4;
+    /* display: flex; */
+    color: white;
+    font-size: 20px;
+    /* justify-content: center;
+    align-items: center; */
+}
+.menu ul
+{
+    list-style-type: none;
+    display: flex;
+
+}
+.menu ul li
+{
+    line-height: 90px;
+    padding-left:20px;
+}
+.menu ul li a
+{
+    text-decoration: none;
+    padding: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 1.3em;
+}
+.menu ul li a:hover
+{
+    background-color:white;
+    color: black;
+}
+.prod1
+{
+    /* background-color:orange; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.prod1 img
+{
+    width: 100%;
+    height: 100%;
+}
+.prod2
+{
+    /* background-color:blueviolet; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.prod2 img
+{
+    width: 100%;
+    height: 100%;
+}
+.prod3
+{
+    /* background-color: violet; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.prod3 img
+{
+    width: 100%;
+    height: 100%;
+}
+.sidebar
+{
+    background-color:rgb(183, 155, 100);
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+}
+.sidebar .right_side
+{
+    width: 100%;
+    height: 150px;
+    padding: 5px;
+    color: white;
+    font-size: 1.0em;
+}
+.content
+{
+    /* background-color:yellowgreen; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 2/4;
+    grid-row: 4/5;
+}
+.content img
+{
+   width: 100%;
+   height: 100%;
+}
+.footer
+{
+    background-color:rgb(132, 114, 81);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-column: 1/4;
+}
+.footer h2
+{
+    color: white;
+    font-weight: bold;
+    font-size: 1.9em;
+}

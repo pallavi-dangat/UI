@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="css/layout6.css">
+</head>
+
+<body>
+  <div class="box">
+    <div class="con1">
+      <div class="main-header">
+        <div class="head">
+          <h3>ALIQUAM</h3>
+        </div>
+
+        <div class="menu">
+          <a href="#">HOME</a>
+          <a href="#">ABOUT</a>
+          <a href="#">SERVICE</a>
+          <a href="#">CONTACT</a>
+        </div>
+
+        <div class="logo">
+          <p>How any questions?</p>
+          <span>+1 123-456-7890</span>
+        </div>
+      </div>
+
+      <div class="slidetext">
+        <h6>15+ YEARS OF EXPERINCE</h6>
+        <h1>Better Private<br>Security</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.<br>Nam ipsam itaque totam.</p>
+        <h4>Call us today</h4>
+        <h5>1-234-SECURE90</h5>
+      </div>
+    </div>
+    <div class="cont2">
+      <div class="right">
+        <h2>Providing Seattle With Superiror Security<br>Solution</h2>
+        <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Quae et voluptate, ut iusto ad minus eum
+          consectetur ea molestiae reiciendis.</p>
+        <h5>CLICK MORE ----></h5>
+      </div>
+      <div class="left">
+        <h6>LET'S NUMBER TALK</h6>
+        <div class="cards">
+          <div class="card">
+            <h1>15+</h1>
+            <h5>Year in businesss</h5>
+          </div>
+          <div class="card">
+            <h1>500+</h1>
+            <h5>Happy Custome</h5>
+          </div>
+        </div>
+
+        <div class="cards1">
+          <div class="card">
+            <h1>128+</h1>
+            <h5>Licensed Officer</h5>
+          </div>
+          <div class="card">
+            <h1>2K+</h1>
+            <h5>Assets Product</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cont3">
+      <h1>Our Service</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Temporibus natus id harum commodi atque magnam vitae! Minima porro harum dolor?</p>
+        
+      <div class="main-con">
+        <div class="sub-div">
+          <img src="img/istockphoto-628817402-1024x1024.jpg" alt="">
+          <div class="side">
+            <h3>Access Solution</h3>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem,deleniti vitae!</p>
+          </div>
+           </div>
+
+         <div class="sub-div">
+           <img src="img/stock-photo-close-up-image-of-male-hands-using-smartphone-at-night-on-city-shopping-street-searching-or-social-1267771792.jpg" alt="">
+           <div class="side">
+            <h3>Alarm System</h3>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem,deleniti vitae!</p>
+          </div>
+         </div>
+
+         <div class="sub-div">
+          <img src="img/istockphoto-1204208551-1024x1024.jpg" alt="">
+          <div class="side">
+            <h3>Buzzers</h3>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem,deleniti vitae!</p>
+          </div>
+         </div>
+          
+         <div class="sub-div1">
+          <img src="img/istockphoto-1405024937-1024x1024.jpg" alt="">
+          <div class="side">
+            <h3>Security Cameras</h3>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem,deleniti vitae!</p>
+          </div>
+           </div>
+
+         <div class="sub-div1">
+           <img src="img/ali-morshedlou-WMD64tMfc4k-unsplash.jpg" alt="">
+           <div class="side">
+            <h3>Intercom System</h3>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem,deleniti vitae!</p>
+          </div>
+         </div>
+
+         <div class="sub-div1">
+          <img src="img/istockphoto-1078066804-1024x1024.jpg" alt="">
+          <div class="side">
+            <h3>Locksmith Services</h3>
+           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem,deleniti vitae!</p>
+          </div>
+         </div>
+         </div>
+         <input type="button" value="VIEW ALL SERVICE">   
+           </div>
+            
+           <div class="cont4">
+            <div class="con">
+              <h6>WHY CHOOSE US</h6>
+              <H1>What Sets Us Apart</H1
+            </div>
+            <div class="footer">
+              <div class="bottam">
+                <div class="last"> 
+                  <h4>Perfection Anytime</h4>
+               <h6>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis nisi magnam architecto fugiat cupiditate inventore laboriosam suscipit quidem, eius hic?</h6>
+                </div>
+
+                <div class="last"> 
+                  <h4>24/7 Communication</h4>
+                  <h6>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis nisi magnam architecto fugiat cupiditate inventore laboriosam suscipit quidem, eius hic?</h6>                </div>
+
+                <div class="last"> 
+                  <h4>Our Fleet</h4>
+                  <h6>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis nisi magnam architecto fugiat cupiditate inventore laboriosam suscipit quidem, eius hic?</h6>                </div>
+
+                <div class="last"> 
+                  <h4>Emergency Help</h4>
+                  <h6>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis nisi magnam architecto fugiat cupiditate inventore laboriosam suscipit quidem, eius hic?</h6>                </div>
+
+                <div class="last"> 
+                  <h4>Advance Technology</h4>
+                  <h6>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis nisi magnam architecto fugiat cupiditate inventore laboriosam suscipit quidem, eius hic?</h6>                </div>
+
+                <div class="last"> 
+                  <h4>Licensed Officer</h4>
+                  <h6>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis nisi magnam architecto fugiat cupiditate inventore laboriosam suscipit quidem, eius hic?</h6>                </div>
+              </div>
+            </div>
+           </div>
+     </div>
+</body>
+</html>

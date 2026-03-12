@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+.box {
+    width: 80%;
+    min-height: 100px;
+    border: 1px solid #000;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    min-height: 60px;
+}
+
+.header .logo {
+    display: flex;
+    flex-direction: row;
+    flex-basis: 50%;
+    background-color: violet;
+    padding: 20px;
+}
+
+.logo h1 {
+    color: #fff;
+}
+
+.header .menu {
+    display: flex;
+    flex-direction: row;
+    flex-basis: 50%;
+    background-color: violet;
+}
+
+.menu ul {
+    list-style-type: none;
+    width: 100%;
+}
+
+.menu ul li {
+    display: inline-block;
+    padding-top: 20px;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: #fff;
+    text-transform: uppercase;
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 10px;
+}
+@media only screen and (max-width:992px)
+{
+    .header
+    {
+        flex-direction: column;
+    }
+}
+@media only screen and (max-width:400px)
+{
+    .box
+    {
+        width: 100%;
+    }
+    .header
+    {
+      flex-direction:column;
+    }
+    .header ul li
+    {
+        display: block;
+    }
+}

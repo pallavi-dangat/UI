@@ -1,0 +1,56 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+table th,tr,td
+{
+    border: 1px solid #000;
+    border-collapse:collapse;
+
+}
+table
+{
+    width: 900px;
+    height: 400px;
+    margin: 100px auto;
+}
+td
+{
+    padding: 0px 10px ;
+    text-align: center;
+}
+th
+{
+    text-align: center;
+    /* padding: 5px; */
+}
+#heading
+{
+     font-size: 1.4em;
+     font-weight: bold;
+     /* background-color: lightseagreen; */
+     /* color: white; */
+}
+#heading td
+{
+   padding: 5px;
+   text-align: center;
+}
+td i:nth-child(1)
+{
+    color: blue;
+}
+td i:nth-child(2)
+{
+    color:orange;
+}
+td i:nth-child(3)
+{
+    color:red;
+}
+td i
+{
+    padding: 5px;
+}

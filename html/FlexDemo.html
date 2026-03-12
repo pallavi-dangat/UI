@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 100%;
+            height: 100vh;
+            position: relative;
+            display: flex;
+            justify-content:center;
+            align-items: center;
+        }
+
+        .nav {
+            width: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: 1;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 8%;
+        }
+
+        .nav .logo {
+            width: 100px;
+        }
+
+        .nav ul li {
+            list-style-type: none;
+            display: inline-block;
+            margin: 20px;
+        }
+
+        .nav ul li a {
+            text-decoration: none;
+            color: white;
+            padding: 10px;
+        }
+
+        .nav ul li a:hover {
+            background-color: white;
+            color: #000;
+        }
+
+        .content {
+            text-align: center;
+        }
+
+        .content h1 {
+            font-size: 8.5em;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .content h1:hover {
+            -webkit-text-stroke-width: 3px;
+            -webkit-text-stroke-color: white;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .content a {
+            display: inline-block;
+            text-decoration: none;
+            padding: 20px 70px;
+            border: 1px solid #fff;
+            color: #fff;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-top: 30px;
+            font-weight: bold;
+            font-size: 1.5em;
+        }
+
+        .white-video {
+            position: absolute;
+            right:0;
+            bottom: 0;
+            width: 100%;
+            z-index: -1;
+        }
+
+        .content a:hover
+        {
+            background-color:rgb(45, 224, 45);
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <video autoplay loop muted plays-inline class="white-video">
+            <source src="../video/1394254-uhd_4096_2160_24fps.mp4">
+        </video>
+
+        <div class="nav">
+            <img src="https://tse2.mm.bing.net/th?id=OIP.kPFhjzrJaff-aRbQrFv-UgHaIW&pid=Api&P=0&h=220" class="logo">
+
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Product</a></li>
+                <li><a href="">Service</a></li>
+                <li><a href="">Contacts</a></li>
+            </ul>
+        </div>
+        <div class="content">
+            <h1>Company Name</h1>
+            <a>Read More</a>
+        </div>
+    </div>
+</body>
+
+</html>
